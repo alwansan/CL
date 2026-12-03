@@ -1,0 +1,3 @@
+1796263004661 DB_PROMOTE_DOWNLOADS_DB_NAME=shabakaty.pro.downloads.database
+1796263004669 DB_PROMOTE_DOWNLOADS_DB_CLASS=com.shabakaty.downloader.data.db.DownloadsDatabase_Impl
+1796263004680 DB_PROMOTE_DOWNLOADS_DAO=com.shabakaty.downloader.lz0
